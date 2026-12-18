@@ -1,0 +1,8 @@
+Employee details
+
+name:Rahul
+email:rahul@gmail.com
+department:IT
+
+password=Welcome@123
+API_KEY=ABCDEFG123456
